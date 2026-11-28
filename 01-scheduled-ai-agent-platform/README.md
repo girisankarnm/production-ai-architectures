@@ -2,7 +2,7 @@
 
 Architecture blueprint for a multi-tenant B2B SaaS platform where users create custom natural-language scheduled AI agents (e.g., *"Every weekday at 8:00 AM IST, check my new legal filings, summarize risks, and email me a digest"*).
 
-[./architecture.png]
+<img src="./architecture.png" alt="Dynamic Scheduled AI Agent Platform Architecture" width="100%" />
 
 ---
 
