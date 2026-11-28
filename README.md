@@ -37,7 +37,7 @@ A living collection of production-grade **AI & Distributed System Design** bluep
 
 Multi-tenant B2B SaaS architecture supporting **50,000 users** and **10,000 daily scheduled agent jobs** with a **60% morning burst (8:00–9:00 AM local time)**.
 
-[./01-scheduled-ai-agent-platform/architecture.png]
+<img src="./01-scheduled-ai-agent-platform/architecture.png" alt="Dynamic Scheduled AI Agent Platform Architecture" width="100%" />
 
 ### Key Engineering Decisions
 - **Two-Stage Execution:** Decouples heavy LLM reasoning (`7:45–7:58 AM` precompute) from time-aligned `8:00 AM` delivery.
