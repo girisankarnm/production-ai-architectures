@@ -1,2 +1,49 @@
-# production-ai-architectures
-Production AI &amp; Distributed System Design Blueprints — LangGraph multi-agent orchestration, multi-tenant MCP, hybrid RAG, guardrails, and cloud-scale architectures.
+<div align="center">
+
+# Production AI & System Design Blueprints
+
+**End-to-End Architecture Designs, Trade-Off Analyses & Production Reliability Patterns**
+
+[https://img.shields.io/badge/Python-3.11+-3776AB?style=flat&logo=python&logoColor=white]
+[https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white]
+[https://img.shields.io/badge/LangGraph-Agentic_AI-1C3C3C?style=flat]
+[https://img.shields.io/badge/PostgreSQL-PgBouncer-4169E1?style=flat&logo=postgresql&logoColor=white]
+[https://img.shields.io/badge/Redis-BullMQ-DC382D?style=flat&logo=redis&logoColor=white]
+[https://img.shields.io/badge/AWS-ECS%20%7C%20ALB-232F3E?style=flat&logo=amazonaws&logoColor=white]
+[https://img.shields.io/badge/License-MIT-green.svg]
+
+</div>
+
+---
+
+## About This Repository
+
+A living collection of production-grade **AI & Distributed System Design** blueprints built around real-world constraints—covering multi-tenant isolation, burst smoothing, deterministic guardrails, idempotent delivery, and full-stack observability.
+
+---
+
+## Architecture Index
+
+| # | Blueprint | Core Patterns | Deep Dive |
+| :--- | :--- | :--- | :--- |
+| **01** | **Dynamic Scheduled AI Agent Platform** | Two-Stage Precompute, `SKIP LOCKED`, Transactional Outbox, LangGraph (`PostgresSaver` + `interrupt`), `delivery_ledger` Idempotency, OTel + Langfuse | [Read Blueprint](./01-scheduled-ai-agent-platform/README.md) |
+| **02** | *Coming Next: Hybrid RAG & FactGraph Guardrails* | Dense + BM25 + RRF, Cohere Rerank, Deterministic QC Gates | *In Progress* |
+
+---
+
+## Featured Blueprint: 01 — Dynamic Scheduled AI Agent Platform
+
+Multi-tenant B2B SaaS architecture supporting **50,000 users** and **10,000 daily scheduled agent jobs** with a **60% morning burst (8:00–9:00 AM local time)**.
+
+[./01-scheduled-ai-agent-platform/architecture.png]
+
+### Key Engineering Decisions
+- **Two-Stage Execution:** Decouples heavy LLM reasoning (`7:45–7:58 AM` precompute) from time-aligned `8:00 AM` delivery.
+- **Zero Duplicate Notifications:** Enforced via deterministic `idempotency_key` (`job_run_id + scheduled_minute`) + `delivery_ledger`.
+- **Immutable Agent Versioning:** Each scheduled run pins an immutable `agent_version` (`v1/v2/v3`) so mid-run edits never corrupt in-flight executions.
+- **Strict Tenant Isolation:** `tenant_id` and RBAC permissions are injected from verified JWT/DB context—never passed by the LLM.
+
+---
+
+## Related Technical Writing
+- **Medium:** [Building Multi-Tenant MCP Servers for Production LangGraph Agents (Without Breaking Security or Context)](https://medium.com/@girisankar005/building-multi-tenant-mcp-servers-for-production-langgraph-agents-a11d07325034)
