@@ -4,13 +4,15 @@
 
 **End-to-End Architecture Designs, Trade-Off Analyses & Production Reliability Patterns**
 
-[https://img.shields.io/badge/Python-3.11+-3776AB?style=flat&logo=python&logoColor=white]
-[https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white]
-[https://img.shields.io/badge/LangGraph-Agentic_AI-1C3C3C?style=flat]
-[https://img.shields.io/badge/PostgreSQL-PgBouncer-4169E1?style=flat&logo=postgresql&logoColor=white]
-[https://img.shields.io/badge/Redis-BullMQ-DC382D?style=flat&logo=redis&logoColor=white]
-[https://img.shields.io/badge/AWS-ECS%20%7C%20ALB-232F3E?style=flat&logo=amazonaws&logoColor=white]
-[https://img.shields.io/badge/License-MIT-green.svg]
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/LangGraph-Agentic_AI-1C3C3C?style=flat" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/PostgreSQL-PgBouncer-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-BullMQ-DC382D?style=flat&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/AWS-ECS%20%7C%20ALB-232F3E?style=flat&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/License-MIT-green.svg" alt="License: MIT" />
+</p>
 
 </div>
 
