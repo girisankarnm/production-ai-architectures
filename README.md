@@ -29,8 +29,8 @@ A living collection of production-grade **AI & Distributed System Design** bluep
 | # | Blueprint | Core Patterns | Deep Dive |
 | :--- | :--- | :--- | :--- |
 | **01** | **Dynamic Scheduled AI Agent Platform** | Two-Stage Precompute, `SKIP LOCKED`, Transactional Outbox, LangGraph (`PostgresSaver` + `interrupt`), `delivery_ledger` Idempotency, OTel + Langfuse | [Read Blueprint](./01-scheduled-ai-agent-platform/README.md) |
-| **02** | *Coming Next: Hybrid RAG & FactGraph Guardrails* | Dense + BM25 + RRF, Cohere Rerank, Deterministic QC Gates | *In Progress* |
-| **03** | **RAG Evaluation Diagnostic (Ragas)** | `Faithfulness`, `Context Precision`, `Context Recall`, Hallucination vs. Silent Recall-Miss Triage, CI/CD Thresholds | [View Lab](./evals/ragas/) |
+| **02** | **Hybrid RAG & FactGraph Guardrails** | Query Rewriting, Dense + BM25 + RRF, Cross-Encoder Rerank, Deterministic FactGraph Gates, Ragas Feedback Loop | [Read Blueprint](./02-hybrid-rag-factgraph/README.md) |
+| **03** | **RAG Evaluation Diagnostic (Ragas)** | `Faithfulness`, `Context Precision`, `Context Recall`, Hallucination vs. Silent Recall-Miss Triage, CI/CD Thresholds | [View Lab](./evals/ragas/README.md) |
 
 ---
 
@@ -49,5 +49,14 @@ Multi-tenant B2B SaaS architecture supporting **50,000 users** and **10,000 dail
 ---
 
 ## Related Technical Writing
+
+**Agentic Architecture & Evaluation**
 - **Medium:** [Building Multi-Tenant MCP Servers for Production LangGraph Agents (Without Breaking Security or Context)](https://medium.com/@girisankar005/building-multi-tenant-mcp-servers-for-production-langgraph-agents-a11d07325034)
--  **Medium:** [Why "Faithfulness = 1.0" Can Still Hide a Broken RAG App: A Hands-On Guide to Ragas](https://medium.com/@girisankar005/why-faithfulness-1-0-can-still-hide-a-broken-rag-app-a-hands-on-guide-to-ragas-e5347f5aaa3a)
+- **Medium:** [Why "Faithfulness = 1.0" Can Still Hide a Broken RAG App: A Hands-On Guide to Ragas](https://medium.com/@girisankar005/why-faithfulness-1-0-can-still-hide-a-broken-rag-app-a-hands-on-guide-to-ragas-e5347f5aaa3a)
+
+**RAG Deep-Dive Series (Blueprint 02)**
+- **Medium:** [Understanding the Modern RAG Workflow: How AI Retrieves and Generates Knowledge](https://medium.com/@girisankar005/understanding-the-modern-rag-workflow-how-ai-retrieves-and-generates-knowledge-189757f22786)
+- **Medium:** [Chunking Strategies in RAG: How Splitting Text Shapes Retrieval and Embeddings](https://medium.com/@girisankar005/%EF%B8%8F-chunking-strategies-in-rag-how-splitting-text-shapes-retrieval-and-embeddings-630b4c89f609)
+- **Medium:** [Embeddings in RAG: Turning Chunks into Mathematical Meaning](https://medium.com/@girisankar005/embeddings-in-rag-turning-chunks-into-mathematical-meaning-161c7202a026)
+- **Medium:** [Retrieval in RAG: How Embeddings Find the Right Answer](https://medium.com/@girisankar005/retrieval-in-rag-how-embeddings-find-the-right-answer-196783a9f208)
+- **Medium:** [Query Rewriting: Turning a User Question into a Better Search](https://medium.com/@girisankar005/query-rewriting-turning-a-user-question-into-a-better-search-f7f1d179e40c)
