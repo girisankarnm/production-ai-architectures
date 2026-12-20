@@ -2,7 +2,7 @@
 
 Production-grade retrieval and generation architecture combining **Query Rewriting**, **Hybrid Search (Dense + BM25 + RRF)**, **Cross-Encoder Reranking**, deterministic **FactGraph claim verification**, and an offline **Ragas evaluation loop**.
 
-[./hybrid-rag-factgraph-architecture.png]
+<img src="./hybrid-rag-factgraph-architecture.png" alt="Dynamic Scheduled AI Agent Platform Architecture" width="100%" />
 
 ## Pipeline Stages & Engineering Decisions
 
