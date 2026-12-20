@@ -19,7 +19,7 @@ Production-grade retrieval and generation architecture combining **Query Rewriti
    Generates answers constrained strictly to retrieved chunks with inline source citations.
 6. **FactGraph Guardrails (Deterministic Claim Check)**  
    Verifies claims, citations, numbers, and policy constraints before returning output. Unsupported answers route to a **Safe Fallback / Refusal** branch rather than reaching the user.
-7. **Offline CI/CD Evaluation Loop ([Ragas Lab](../../evals/ragas/))**  
+7. **Offline CI/CD Evaluation Loop ([Ragas Lab](../evals/ragas/README.md))**
    Scores `Faithfulness`, `Context Precision`, and `Context Recall` against golden test sets before prompt, chunking, embedding, or reranker changes ship.
 
 ## Deep-Dive Technical Series
