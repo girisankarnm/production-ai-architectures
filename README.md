@@ -30,6 +30,7 @@ A living collection of production-grade **AI & Distributed System Design** bluep
 | :--- | :--- | :--- | :--- |
 | **01** | **Dynamic Scheduled AI Agent Platform** | Two-Stage Precompute, `SKIP LOCKED`, Transactional Outbox, LangGraph (`PostgresSaver` + `interrupt`), `delivery_ledger` Idempotency, OTel + Langfuse | [Read Blueprint](./01-scheduled-ai-agent-platform/README.md) |
 | **02** | *Coming Next: Hybrid RAG & FactGraph Guardrails* | Dense + BM25 + RRF, Cohere Rerank, Deterministic QC Gates | *In Progress* |
+| **03** | **RAG Evaluation Diagnostic (Ragas)** | `Faithfulness`, `Context Precision`, `Context Recall`, Hallucination vs. Silent Recall-Miss Triage, CI/CD Thresholds | [View Lab](./evals/ragas/) |
 
 ---
 
