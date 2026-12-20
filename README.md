@@ -50,3 +50,4 @@ Multi-tenant B2B SaaS architecture supporting **50,000 users** and **10,000 dail
 
 ## Related Technical Writing
 - **Medium:** [Building Multi-Tenant MCP Servers for Production LangGraph Agents (Without Breaking Security or Context)](https://medium.com/@girisankar005/building-multi-tenant-mcp-servers-for-production-langgraph-agents-a11d07325034)
+-  **Medium:** [Why "Faithfulness = 1.0" Can Still Hide a Broken RAG App: A Hands-On Guide to Ragas](https://medium.com/@girisankar005/why-faithfulness-1-0-can-still-hide-a-broken-rag-app-a-hands-on-guide-to-ragas-e5347f5aaa3a)
